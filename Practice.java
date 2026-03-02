@@ -8,7 +8,13 @@ public class Practice {
         System.out.println(n);
 
     }
+    public void myName(String s){
+        System.out.println("My name is :"+s);
+    }
     public static void main(String[] args) {
         print(1,5);
+        String s = "Abhay";
+        Practice p = new Practice();
+        p.myName(s);
     }
 }
